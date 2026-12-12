@@ -5,7 +5,9 @@
     <File Path="Directory.build.props" />
     <File Path="Directory.Packages.props" />
   </Folder>
-  <Folder Name="/src/" />
+  <Folder Name="/src/">
+    <Project Path="SiloSync.ImageCompressor/SiloSync.ImageCompressor.csproj" />
+  </Folder>
   <Folder Name="/src/Api/">
     <Project Path="SiloSync.Api/SiloSync.Api.csproj" />
   </Folder>
